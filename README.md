@@ -1,5 +1,1 @@
-- 👋 Hi, I’m Amir Vahedi
-- 👀 Backend Developer - Interested in Machime Learning
-- 🌱 My TechStack: PHP/Laravel, Python
-- 💞️ I’m looking to collaborate on Backend & ML/DL projects (especially MedicalAI)
-- 📫 Mail me for collaboration: AmirVahedix@gmail.com
+
